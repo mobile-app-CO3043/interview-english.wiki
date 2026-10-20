@@ -39,6 +39,3 @@ Trang này là trang điều hướng tài liệu của dự án. Nội dung chi
 - Task test/interview với người dùng mục tiêu vẫn đang được thực hiện, vì vậy chưa có kết luận về việc sử dụng lặp lại hoặc mức phù hợp của mobile.
 - MVP hiện chưa bao gồm AI chấm phát âm/nội dung, chatbot phỏng vấn hoặc đồng bộ tài khoản.
 
-## Cách sử dụng trang này trong GitHub Wiki
-
-Tạo trang Wiki có tên `Home`, dán nội dung này vào rồi lưu. Sau đó kiểm tra các liên kết bằng cửa sổ ẩn danh trước khi nộp bài.
