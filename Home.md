@@ -1,5 +1,19 @@
 Welcome to the interview-english wiki!
 
+## Assignment 2 — Product Design, Prototyping & Validation
+
+Cập nhật 20/11/2026: đang chuẩn bị, **chưa đủ điều kiện nộp**. Chưa có bằng chứng test ≥3 người hoặc iteration dựa trên quan sát trong bộ tài liệu mới. Không suy ra đã test từ trạng thái nghiên cứu ở Assignment 1 bên dưới.
+
+- [A2 Overview và rubric](A2-Overview)
+- [MVP, user flows, design system và quyết định thiết kế](A2-Product-Design)
+- [Usability test protocol và mẫu ghi nhận — chưa có kết quả](A2-Usability-Testing)
+- [Behance case study — bản thảo chưa xuất bản](A2-Behance-Draft)
+- [Figma design](https://www.figma.com/design/x11OJ7cFULJTR3nITsWBJF/Interview-English?node-id=24-9)
+- [Interactive prototype](https://www.figma.com/proto/x11OJ7cFULJTR3nITsWBJF/Interview-English?node-id=24-9&starting-point-node-id=24%3A9)
+- [Landing page công khai](https://interview-english-software-intern.baohuynhgpt.chatgpt.site)
+
+AI hỗ trợ đáng kể việc tạo prototype, bản nháp tài liệu và website. Nhóm cần tự nghiên cứu, thiết kế lại theo bằng chứng, biên tập và ghi rõ đóng góp để đáp ứng điều kiện tác giả chính. Tiến độ prototype đang mô phỏng từng kịch bản, chưa tích lũy nhiều câu. Figma Starter đã hết lượt MCP khi bổ sung phần này. Chưa cập nhật GitHub Project; các task cần nhóm gán owner và trạng thái thật.
+
 # Interview English — Assignment 1
 
 Trang này là trang điều hướng tài liệu của dự án. Nội dung chi tiết nằm trong báo cáo Assignment 1 và các tài liệu liên quan.
