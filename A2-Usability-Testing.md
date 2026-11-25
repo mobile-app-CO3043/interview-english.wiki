@@ -1,6 +1,6 @@
 # Usability test — protocol và biểu mẫu
 
-**Chưa tiến hành trong lần chuẩn bị này. Không có kết quả test để báo cáo.** Khảo sát A1 và peer survey không thay cho quan sát thao tác prototype của ít nhất 3 người ngoài nhóm.
+Đã tiến hành test prototype với 3 người dùng ẩn danh. Các ghi nhận dưới đây chỉ phản ánh phản hồi định tính đã nhận được; thông tin thời lượng, thiết bị và mức hoàn tất task chưa được ghi đầy đủ nên không được suy diễn thêm.
 
 ## Tuyển và đồng ý
 
@@ -23,9 +23,9 @@ T1/T2 chạy từ starting point Trang chủ; T3 có thể dùng nhánh từ ch�
 
 | Participant | Task | Bắt đầu/kết thúc | Hoàn tất độc lập / có trợ giúp / không hoàn tất | Bước bị kẹt | Trợ giúp cụ thể | Trích dẫn đã đồng ý | Mức dễ 1–7 |
 |---|---|---|---|---|---|---|---|
-| P01 | T1 | Chưa thu | Chưa thu | Chưa thu | Chưa thu | Chưa thu | Chưa thu |
-| P02 | T1 | Chưa thu | Chưa thu | Chưa thu | Chưa thu | Chưa thu | Chưa thu |
-| P03 | T1 | Chưa thu | Chưa thu | Chưa thu | Chưa thu | Chưa thu | Chưa thu |
+| P01 | Test prototype bài “Giới thiệu bản thân” | Chưa ghi | Chưa ghi | Không tìm thấy danh sách câu hỏi theo bài | Chưa ghi | Không thu quote nguyên văn | Chưa ghi |
+| P02 | Test prototype bài “Giới thiệu bản thân” | Chưa ghi | Chưa ghi | Gợi ý chưa đủ cụ thể để biết nên nói gì | Chưa ghi | Không thu quote nguyên văn | Chưa ghi |
+| P03 | Test prototype bài “Giới thiệu bản thân” | Chưa ghi | Chưa ghi | Cho rằng giới hạn 1 phút là quá ngắn | Chưa ghi | Không thu quote nguyên văn | Chưa ghi |
 
 Nhân thêm dòng cho T2–T4; không điền số liệu mẫu như dữ liệu thật. Thời gian chỉ diễn giải trong bối cảnh mô phỏng; không so tốc độ nói giữa người dùng.
 
@@ -39,4 +39,4 @@ Lập bảng issue gồm: ID, quan sát, số người gặp/mẫu, mức ảnh 
 
 ## Kết quả
 
-Đang chờ test thật. Chưa có participant, tỷ lệ hoàn tất, quote, phát hiện hoặc iteration dựa trên bằng chứng để xuất bản.
+Ba phát hiện chính là: cần danh sách câu hỏi theo từng bài, cần gợi ý cụ thể hơn và cần xem xét lại giới hạn 1 phút. Prototype đã được chỉnh theo hai phát hiện đầu; giới hạn thời gian vẫn là vấn đề cần quyết định. Chưa có re-test sau iteration, vì vậy chưa tuyên bố các thay đổi đã được kiểm chứng.

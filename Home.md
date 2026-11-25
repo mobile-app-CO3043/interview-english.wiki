@@ -2,15 +2,16 @@ Welcome to the interview-english wiki!
 
 ## Assignment 2 — Product Design, Prototyping & Validation
 
-Cập nhật 20/11/2026: đang chuẩn bị, **chưa đủ điều kiện nộp**. Chưa có bằng chứng test ≥3 người hoặc iteration dựa trên quan sát trong bộ tài liệu mới. Không suy ra đã test từ trạng thái nghiên cứu ở Assignment 1 bên dưới.
+Cập nhật 25/11/2026: đã có prototype, landing page, Behance và kết quả test 3 người; cần nhóm rà soát bằng chứng và re-test iteration trước khi nộp.
 
 - [A2 Overview và rubric](A2-Overview)
 - [MVP, user flows, design system và quyết định thiết kế](A2-Product-Design)
-- [Usability test protocol và mẫu ghi nhận — chưa có kết quả](A2-Usability-Testing)
-- [Behance case study — bản thảo chưa xuất bản](A2-Behance-Draft)
+- [Usability test protocol và kết quả ghi nhận](A2-Usability-Testing)
+- [Behance case study và nội dung dự án](A2-Behance-Draft)
 - [Figma design](https://www.figma.com/design/x11OJ7cFULJTR3nITsWBJF/Interview-English?node-id=24-9)
 - [Interactive prototype](https://www.figma.com/proto/x11OJ7cFULJTR3nITsWBJF/Interview-English?node-id=24-9&starting-point-node-id=24%3A9)
 - [Landing page công khai](https://interview-english-software-intern.baohuynhgpt.chatgpt.site)
+- [Behance case study](https://www.behance.net/gallery/259021391/Interview-English)
 
 AI hỗ trợ đáng kể việc tạo prototype, bản nháp tài liệu và website. Nhóm cần tự nghiên cứu, thiết kế lại theo bằng chứng, biên tập và ghi rõ đóng góp để đáp ứng điều kiện tác giả chính. Tiến độ prototype đang mô phỏng từng kịch bản, chưa tích lũy nhiều câu. Figma Starter đã hết lượt MCP khi bổ sung phần này. Chưa cập nhật GitHub Project; các task cần nhóm gán owner và trạng thái thật.
 
@@ -50,6 +51,6 @@ Trang này là trang điều hướng tài liệu của dự án. Nội dung chi
 
 - Project board đã được mở Public và đang dùng ba cột `Todo`, `In progress`, `Done`.
 - Khảo sát hiện có 23 phản hồi; mẫu phân tích theo target user hẹp là 9 phản hồi.
-- Task test/interview với người dùng mục tiêu vẫn đang được thực hiện, vì vậy chưa có kết luận về việc sử dụng lặp lại hoặc mức phù hợp của mobile.
-- MVP hiện chưa bao gồm AI chấm phát âm/nội dung, chatbot phỏng vấn hoặc đồng bộ tài khoản.
+- Đã test prototype với 3 người dùng; các vấn đề chính là danh sách câu hỏi, mức cụ thể của gợi ý và giới hạn 1 phút.
+- Prototype mô phỏng phản hồi nội dung bằng AI; chưa chấm phát âm, chưa có chatbot phỏng vấn hoặc đồng bộ tài khoản.
 

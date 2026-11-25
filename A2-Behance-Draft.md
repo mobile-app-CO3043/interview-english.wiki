@@ -1,6 +1,6 @@
 # Interview English — Nói được, không chỉ nhớ từ.
 
-**Bản thảo biên tập, chưa xuất bản.** Nhóm cần tự viết lại theo quyết định và quá trình thật, bổ sung bằng chứng kiểm thử trước khi xuất bản. Không đưa phần “chưa thu” lên Behance như kết quả nghiên cứu.
+**Đã xuất bản:** [Interview English — Behance case study](https://www.behance.net/gallery/259021391/Interview-English). Nội dung cần tiếp tục được nhóm kiểm tra để bảo đảm khớp với prototype và bằng chứng test thật.
 
 ## Product overview
 
@@ -22,7 +22,7 @@ Một vòng luyện có điểm bắt đầu và kết thúc: đọc/nghe câu h
 - Cho phép tiếp tục khi không cấp micro.
 - Cho nghe lại, ghi lại và xóa bản thu tạm; giải thích dữ liệu tại điểm sử dụng.
 - Tách lựa chọn tự đánh giá với xác nhận lưu để người học có thể sửa.
-- Giữ scope nhỏ và khả thi cho Assignment 3; chưa có AI chấm điểm.
+- Prototype có trạng thái phản hồi nội dung bằng AI; chưa chấm phát âm và không bảo đảm kết quả phỏng vấn.
 
 Những lý do trên là rationale thiết kế cần nhóm duyệt và kiểm chứng, chưa phải kết luận từ test.
 
@@ -34,13 +34,13 @@ Chèn một flow chính ngắn và một nhánh permission/lỗi lưu. Chèn fou
 
 Ưu tiên 6 màn hình kể trọn một lượt: Trang chủ, câu hỏi, đang thu, nghe lại, gợi ý/tự đánh giá, kết quả đã lưu. Thêm 2 ảnh permission và lỗi lưu khi giải thích recovery. Xuất ảnh rõ chữ từ Figma, không dùng ảnh giả giao diện đã phát hành.
 
-## Usability findings — chờ dữ liệu thật
+## Usability findings
 
-Sau ít nhất 3 buổi, ghi phương pháp, participant ẩn danh, task, version, hoàn tất độc lập/có trợ giúp và 2–3 issue có quan sát cụ thể. Không thay task test bằng câu hỏi “có thích không”. Không thêm testimonial hoặc tỷ lệ không có nguồn.
+Đã test 3 người dùng ẩn danh. P01 cần danh sách câu hỏi theo từng bài; P02 cần gợi ý cụ thể hơn cho từng câu; P03 cho rằng 1 phút trả lời là quá ngắn. Đây là phản hồi định tính, không phải tỷ lệ đại diện. Chi tiết protocol và bảng ghi nhận nằm trong [A2-Usability-Testing](A2-Usability-Testing).
 
-## Iteration — chờ bằng chứng thật
+## Iteration
 
-Chọn một issue quan trọng. Trình bày ảnh trước/sau cùng quan sát thúc đẩy thay đổi. Nêu điều đã cải thiện và điều chưa kiểm tra lại. Các frame do AI chuẩn bị không tự được tính là iteration từ usability testing.
+Hai thay đổi đã được đưa vào prototype: thêm màn hình danh sách câu hỏi theo bài và làm phần gợi ý cụ thể hơn. Chưa re-test sau thay đổi; giới hạn 1 phút vẫn cần được quyết định và kiểm tra tiếp. Các frame do AI hỗ trợ tạo không tự được tính là iteration từ usability testing.
 
 ## Try the prototype
 
@@ -48,4 +48,4 @@ Chọn một issue quan trọng. Trình bày ảnh trước/sau cùng quan sát 
 
 ## Reflection & AI disclosure
 
-Nhóm điền những gì học được, giới hạn mẫu và ưu tiên triển khai A3. Công khai AI đã hỗ trợ frame, liên kết, bản nháp nội dung và website. Mô tả phần nhóm tự thiết kế, nghiên cứu và sửa theo bằng chứng; xem AI disclosure trong README. Xuất bản trên tài khoản Behance của nhóm sau khi các phần này có thật, sau đó cập nhật link trên landing và Wiki.
+Nhóm cần điền những gì học được, giới hạn mẫu và ưu tiên triển khai A3. AI đã hỗ trợ frame, liên kết, bản nháp nội dung và website; nhóm vẫn chịu trách nhiệm kiểm tra, chọn và sửa quyết định cuối cùng. Không có participant, quote hoặc kết quả nào được tạo thay dữ liệu thật. Link Behance đã được cập nhật trên landing page và Wiki.
